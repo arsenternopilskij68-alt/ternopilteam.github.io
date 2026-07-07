@@ -1,0 +1,1 @@
+# ternopilteam.github.io
